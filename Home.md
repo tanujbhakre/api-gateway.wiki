@@ -2,7 +2,7 @@
 
 ##Functionality
 
-When a request is receive by API Gateway 
+When a request is receive by API Gateway: 
 
 **Case 1:**
 If incoming request is for log in it gets the login details from incoming request and gets the user details (by invoking another micro service or in memory database). If the user credentials are correct Gateway generates a token and adds it to response header.
