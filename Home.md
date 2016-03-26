@@ -9,3 +9,7 @@ If incoming request is for log-in it gets the login details from incoming reques
 
 **Case 2:** 
 If the URL is not for login gateway retrieves the token from the request header and validates it. If the token is valid the gateway gets context URL for micro-service with the help of incoming request, and delegates the incoming request to micro-service and responds to incoming request with the response received from micro-service.
+
+**Getting User Details**:
+When user tries to log in, API Gateway needs to validate the incoming credentials. To achieve this API Gateway uses **UserService** interface.The current implementation of API Gateway uses **DummyUserService** implementation which uses in memory configuration.
+To get the details from other source UserService needs to be implemented.
