@@ -13,8 +13,8 @@ Below is sample configuration in **context-path-mapping.json**:
      }
     ]
 
--  **pattens**:List of regular expression against which incoming request will be matched.
--  **context**:Context root for which will be used for request delegation.
+-  **pattens** : List of regular expression against which incoming request will be matched.
+-  **context** : Context root for which will be used for request delegation.
 
 The request URL is matched with the all the regular expressions present in pattern and if request URL matches any one of the pattern, corresponding context is used as context path of the micro-service where request is to be delegated.
 
