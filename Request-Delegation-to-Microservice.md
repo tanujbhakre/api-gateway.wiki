@@ -1,4 +1,5 @@
-API Gateway needs a mechanism to understand which micro-service is responsible to handle the incoming request. This is achieved with the help of request URL. API Gateway uses **ContextRootProvider** interface which returns with the context root of the microservice responsible for handling the request. 
+API Gateway needs a mechanism to understand which micro-service is responsible to handle the incoming request. This is achieved with the help of request URL. API Gateway uses **ContextRootProvider** interface which returns with the context root of the microservice responsible for handling the request.  
+
 Current implementation of API Gateway uses **PropertiesContextRootProvider** implementation, this implementation reads the details from */environment/context-path-mapping.json* to read the configuration on server start up.
 Below is sample configuration in **context-path-mapping.json**:
 
