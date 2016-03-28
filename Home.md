@@ -5,7 +5,7 @@
 When a request is receive by API Gateway: 
 
 **Case 1:**
-If incoming request is for log-in it gets the login details from incoming request and gets the user details (by invoking another micro service or in memory database). If the user credentials are correct Gateway generates a token and adds it to response header.
+If incoming request is for log-in it gets the login details from incoming request and gets the user details. If the user credentials are correct Gateway generates a token and adds it to response header.
 
 **Case 2:** 
-If the URL is not for login gateway retrieves the token from the request header and validates it. If the token is valid the gateway gets context URL for micro-service with the help of incoming request, and delegates the incoming request to micro-service and responds to incoming request with the response received from micro-service.
+If the URL is not for login, API Gateway retrieves the token from the request header and validates it. If the token is valid the gateway gets context URL for micro-service with the help of request URL, and delegates the incoming request to microservice and responds to incoming request with the response received from microservice.
