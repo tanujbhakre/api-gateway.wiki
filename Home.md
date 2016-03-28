@@ -17,7 +17,6 @@ When user tries to log in, API Gateway needs to validate the incoming credential
 API Gateway needs a mechanism to understand which micro-service is responsible to handle the incoming request. This is achieved by using the request URL. API Gateway uses **ContextRootProvider** interface. 
 Current implementation of API Gateway uses **PropertiesContextRootProvider** implementation, this implementation reads the details from */environment/context-path-mapping.json* to read the configuration on server start up.
 Below is sample configuration in **context-path-mapping.json**:
-    
     [
      {
       "patterns":["/dia/.*","/dia/pickup/.*"],
