@@ -1,0 +1,1 @@
+Following changes you might need to do in order to use API Gateway:
