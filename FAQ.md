@@ -1,6 +1,6 @@
 **Q. How can I change the login URL?**  
 
-A. *org.tanujb.gateway.config.spring.SecurityConfig* has LOG_IN_URL static variable, change its value to the URL which you want for authentication.
+A. *org.tanujb.gateway.config.spring.SecurityConfig* has **LOG_IN_URL** static variable, change its value to the URL which you want for authentication.
 
 **Q. How can I add a resource which is not secured (should not be authenticated)?**  
 
