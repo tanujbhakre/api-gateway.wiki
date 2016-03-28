@@ -13,5 +13,17 @@ If the URL is not for login gateway retrieves the token from the request header 
 **Getting User Details**:
 When user tries to log in, API Gateway needs to validate the incoming credentials. To achieve this API Gateway uses **UserService** interface. Current implementation of API Gateway uses **DummyUserService** implementation which uses in memory configuration. To get the details from other source **UserService** needs to be implemented and that implementation needs to be used.
 
-**Configuring the delegation details**
-API Gateway needs a mechanism to understand which micro-service to delegate the incoming request. This is achieved by using the incoming request's URL. The incoming URL is used to fetch the context path of the micro-service which is responsible to handle incoming request. API Gateway uses **ContextRootProvider** interface. Current implementation of API Gateway uses **PropertiesContextRootProvider** implementation, this implementation reads the details from */environment/context-path-mapping.json* to read the configuration on server start up.
+**Configuring the delegation details:**
+API Gateway needs a mechanism to understand which micro-service is responsible to handle the incoming request. This is achieved by using the request URL. API Gateway uses **ContextRootProvider** interface. 
+Current implementation of API Gateway uses **PropertiesContextRootProvider** implementation, this implementation reads the details from */environment/context-path-mapping.json* to read the configuration on server start up.
+Below is sample configuration in **context-path-mapping.json**:
+[
+	{
+		"patterns":["/dia/.*","/dia/pickup/.*"],
+		"context":"http://localhost:8666/dia-mockws-war"
+	},
+	{
+		"patterns":["/api/datastore/.*"],
+		"context":"https://data.gov.in"
+	}
+]
