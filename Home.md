@@ -20,10 +20,15 @@ Below is sample configuration in **context-path-mapping.json**:
 
     [
      {
-      "patterns":["/dia/.*","/dia/pickup/.*"],
-      "context":"http://localhost:8666/dia-mockws-war"
+      "patterns":["/user/.*","/login/.*"],
+      "context":"https://user.userdetails/"
      },{
       "patterns":["/api/datastore/.*"],
       "context":"https://data.gov.in"
      }
     ]
+
+**pattens**:List of regular expression against which incoming request will be matched.
+**context**:Context root for the patterns.
+
+The request URL is matched with the all the regular expressions present in pattern and if request URL matches any one of the pattern, corresponding context is used as context path of the micro-service where request is to be delegated.
