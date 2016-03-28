@@ -18,4 +18,4 @@ Below is sample configuration in **context-path-mapping.json**:
 
 The request URL is matched with the all the regular expressions present in pattern and if request URL matches any one of the pattern, corresponding context is used as context path of the micro-service where request is to be delegated.
 
-To get the context root from other source **ContextRootProvider** needs to be implemented and that implementation needs to be used in API Gateway.
+To get the context root from other source **ContextRootProvider** needs to be implemented which should then be used in API Gateway.
