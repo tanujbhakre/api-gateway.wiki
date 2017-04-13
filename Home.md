@@ -1,6 +1,6 @@
-#Welcome to the API gateway wiki!
+# Welcome to the API gateway wiki!
 
-##Functionality
+## Functionality
 
 When a request is receive by API Gateway: 
 
